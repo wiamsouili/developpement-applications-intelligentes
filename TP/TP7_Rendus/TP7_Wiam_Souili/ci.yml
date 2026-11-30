@@ -1,4 +1,4 @@
-# Intégration continue de MaintAI (TP7).
+## Intégration continue de MaintAI (TP7).
 # GitHub ne lit ce fichier qu'à la racine du dépôt : .github/workflows/ci.yml
 # À chaque push sur main et à chaque pull request : lint, entraînement, tests, image Docker.
 # À chaque tag v* (v0.5.0, v0.5.1...) : l'image est en plus publiée sur ghcr.io.
