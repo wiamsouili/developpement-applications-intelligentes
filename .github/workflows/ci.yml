@@ -13,7 +13,7 @@ on:
 
 defaults:
   run:
-    working-directory: TP/TP10/TP10_wiam_souili          # le projet est dans ce dossier du dépôt
+    working-directory: TP/TP10_Rendus/TP10_Wiam_Souili          # le projet est dans ce dossier du dépôt
 
 jobs:
   test:
@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-          cache-dependency-path: TP/TP10/TP10_wiam_souili/requirements.txt
+          cache-dependency-path: TP/TP10_Rendus/TP10_Wiam_Souili/requirements.txt
       - run: pip install -r requirements.txt   # 3. les bibliothèques, versions figées
       - run: pip install -e .
       - run: ruff check maintai tests ui       # 4. le style et les erreurs simples
@@ -35,8 +35,8 @@ jobs:
         with:
           name: maintai-modele
           path: |
-            TP/TP10/TP10_wiam_souili/models/
-            TP/TP10/TP10_wiam_souili/data/sensors.csv
+            TP/TP10_Rendus/TP10_Wiam_Souili/models/
+            TP/TP10_Rendus/TP10_Wiam_Souili/data/sensors.csv
 
   image:
     needs: test                        # seulement si les tests sont verts
